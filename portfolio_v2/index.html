@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nigus Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="overlay">
+      <div class="profile">
+        <img src="nigus.jpg" alt="Nigus Picture" class="profile-img">
+
+        <div>
+          <h1>Nigus Hagos</h1>
+          <p>Software Engineer</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section">
+    <h2>About Me</h2>
+
+    <p>
+  I am a passionate Software Engineering student focused on building
+  modern, efficient, and user friendly applications. I enjoy solving
+  real world problems through technology and continuously improving my
+  skills in both frontend and backend development.
+
+  I work with technologies such as HTML, CSS, JavaScript, React,
+  Node.js, PHP, Java, MySQL, PostgreSQL, Git, GitHub, and AWS Lambda.
+
+  Beyond coding, I value creativity, teamwork, problem-solving,
+  communication, adaptability, and critical thinking qualities that
+  are essential for successful software engineers. I am always eager to
+  learn new technologies, contribute to meaningful projects, and grow as
+  a developer while creating systems that provide real value to users.
+</p>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section">
+    <h2>Skills</h2>
+
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">PHP</div>
+      <div class="skill">Java</div>
+      <div class="skill">MySQL</div>
+      <div class="skill">PostgreSQL</div>
+      <div class="skill">Git & GitHub</div>
+      <div class="skill">AWS Lambda</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+<section class="section">
+  <h2>Projects</h2>
+
+  <div class="projects" id="projectsContainer">
+
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section class="section">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <input type="email" id="email" placeholder="Your Email" required>
+
+      <textarea id="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <p id="successMessage"></p>
+  </section>
+
+  <script src="portfolio.js"></script>
+
+</body>
+</html>
